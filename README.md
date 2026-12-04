@@ -46,7 +46,7 @@ rpm -q guestfs-tools     # package presence
 - `charly.yml` — the `github-actions:` candy entity: the pinned
   `ACT_VERSION`/`ACTIONLINT_VERSION` vars, the two `download:` steps, the
   `guestfs-tools` package, and the `check:` steps.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
